@@ -1300,6 +1300,8 @@
 
 ## Python 
 
+- [bcsutar/BambuddyTray](https://github.com/bcsutar/BambuddyTray) - Native macOS menu bar companion for Bambuddy. Monitor your Bambu Lab printers locally with live status badges and no cloud dependency.
+- [TheSpaghettiDetective/obico-server](https://github.com/TheSpaghettiDetective/obico-server) - Open-source AI failure detection and remote monitoring for 3D printers running OctoPrint or Klipper. Self-host it on your own computer.
 - [sybil-solutions/skill-distill](https://github.com/sybil-solutions/skill-distill) - Distill a good Claude Code / Codex session into a skill an open-weight model can follow to reproduce the task
 - [elrandar/tricount-api](https://github.com/elrandar/tricount-api) - Unofficial Tricount API client for Python: read, export, back up and automate your tricounts
 - [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) - Open-source plugin for designing and reviewing software with agents
@@ -1630,6 +1632,7 @@
 
 ## Swift 
 
+- [clabeuhtegrite/bambuddy-pocket](https://github.com/clabeuhtegrite/bambuddy-pocket) - BamPocket — native SwiftUI iOS/iPad client for the self-hosted Bambuddy 3D-printer manager (Bambu Lab). Real-time monitoring, controls, queue, archives, camera, library/projects, print launch & slicin
 - [vinzdg/codenotch](https://github.com/vinzdg/codenotch) - A macOS app that pins usage limits from Claude Code, Cursor, Codex, and Antigravity to a screen edge.
 - [chattymin/PokeTokenBar](https://github.com/chattymin/PokeTokenBar) - Use your tokens to raise, evolve, and collect Pokémon! 🥚
 - [drumih/turbo-fieldfare](https://github.com/drumih/turbo-fieldfare) - Gemma 4 26B-A4B inference in ~2 GB of RAM on any M-series MacBook
@@ -1685,6 +1688,8 @@
 
 ## TypeScript 
 
+- [backnotprop/pstack](https://github.com/backnotprop/pstack) - Use pstack with claude, codex, pi, antigravity - Skills and principles for rigorous AI-assisted engineering
+- [cursor/plugins](https://github.com/cursor/plugins) - Cursor plugin specification and official plugins
 - [DIYgod/RSSHub](https://github.com/DIYgod/RSSHub) - 🧡 Everything is RSSible
 - [miurla/morphic](https://github.com/miurla/morphic) - An AI-powered search engine with a generative UI
 - [SoluceTechnologies/openmailbox](https://github.com/SoluceTechnologies/openmailbox) - An open source mail client for iOS and Android, with no server in between.
