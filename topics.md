@@ -2637,6 +2637,7 @@
 
 ## ios 
 
+- [crabrowser/cra](https://github.com/crabrowser/cra) - The open-source Arc replacement for macOS, and Arc Search's on iPhone (App Store). Spaces, pinned tabs, split view, Little Windows and Arc's shortcuts on Chromium, with your Arc sidebar imported in on
 - [clabeuhtegrite/bambuddy-pocket](https://github.com/clabeuhtegrite/bambuddy-pocket) - BamPocket — native SwiftUI iOS/iPad client for the self-hosted Bambuddy 3D-printer manager (Bambu Lab). Real-time monitoring, controls, queue, archives, camera, library/projects, print launch & slicin
 - [conorluddy/ios-simulator-skill](https://github.com/conorluddy/ios-simulator-skill) - XCode CLI & Simulator Skill. Progressive disclosure of output. Minimises context & token use. Lets AI agents build, run sim & drive iOS apps without drowning in Xcode output. Now with Duo support.
 - [mullvad/mullvadvpn-app](https://github.com/mullvad/mullvadvpn-app) - The Mullvad VPN client app for desktop and mobile
@@ -3024,6 +3025,7 @@
 
 ## macos 
 
+- [crabrowser/cra](https://github.com/crabrowser/cra) - The open-source Arc replacement for macOS, and Arc Search's on iPhone (App Store). Spaces, pinned tabs, split view, Little Windows and Arc's shortcuts on Chromium, with your Arc sidebar imported in on
 - [bcsutar/BambuddyTray](https://github.com/bcsutar/BambuddyTray) - Native macOS menu bar companion for Bambuddy. Monitor your Bambu Lab printers locally with live status badges and no cloud dependency.
 - [saadkamal/opensky](https://github.com/saadkamal/opensky) - The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.
 - [chattymin/PokeTokenBar](https://github.com/chattymin/PokeTokenBar) - Use your tokens to raise, evolve, and collect Pokémon! 🥚
@@ -3628,7 +3630,7 @@
 - [jimmidyson/configmap-reload](https://github.com/jimmidyson/configmap-reload) - Simple binary to trigger a reload when a Kubernetes ConfigMap is updated
 - [smmr-software/privacy-redirect-safari](https://github.com/smmr-software/privacy-redirect-safari) - A Safari extension that redirects Twitter, YouTube, Reddit, and more to privacy friendly alternatives.
 - [phntxx/dashboard](https://github.com/phntxx/dashboard) - :bar_chart: a nice and simple dashboard / landing page. (deprecated)
-- [cunnie/sslip.io](https://github.com/cunnie/sslip.io) - Golang-based DNS server which maps DNS records with embedded IP addresses to those addresses.
+- [nip-io/sslip.io](https://github.com/nip-io/sslip.io) - Golang-based DNS server which maps DNS records with embedded IP addresses to those addresses.
 - [saphoooo/freebox_exporter](https://github.com/saphoooo/freebox_exporter) - A prometheus exporter for freebox stats
 - [cratonica/2goarray](https://github.com/cratonica/2goarray) - A simple utility to encode a file (or any other data) into a Go byte array.
 - [hashicorp/vault-examples](https://github.com/hashicorp/vault-examples) - A collection of example code snippets demonstrating the various ways to use the HashiCorp Vault client libraries.
@@ -4594,6 +4596,7 @@
 
 ## swift 
 
+- [crabrowser/cra](https://github.com/crabrowser/cra) - The open-source Arc replacement for macOS, and Arc Search's on iPhone (App Store). Spaces, pinned tabs, split view, Little Windows and Arc's shortcuts on Chromium, with your Arc sidebar imported in on
 - [chattymin/PokeTokenBar](https://github.com/chattymin/PokeTokenBar) - Use your tokens to raise, evolve, and collect Pokémon! 🥚
 - [drumih/turbo-fieldfare](https://github.com/drumih/turbo-fieldfare) - Gemma 4 26B-A4B inference in ~2 GB of RAM on any M-series MacBook
 - [jordanbaird/Ice](https://github.com/jordanbaird/Ice) - Powerful menu bar manager for macOS
@@ -4625,6 +4628,7 @@
 
 ## swiftui 
 
+- [crabrowser/cra](https://github.com/crabrowser/cra) - The open-source Arc replacement for macOS, and Arc Search's on iPhone (App Store). Spaces, pinned tabs, split view, Little Windows and Arc's shortcuts on Chromium, with your Arc sidebar imported in on
 - [clabeuhtegrite/bambuddy-pocket](https://github.com/clabeuhtegrite/bambuddy-pocket) - BamPocket — native SwiftUI iOS/iPad client for the self-hosted Bambuddy 3D-printer manager (Bambu Lab). Real-time monitoring, controls, queue, archives, camera, library/projects, print launch & slicin
 - [chattymin/PokeTokenBar](https://github.com/chattymin/PokeTokenBar) - Use your tokens to raise, evolve, and collect Pokémon! 🥚
 - [jordanbaird/Ice](https://github.com/jordanbaird/Ice) - Powerful menu bar manager for macOS
